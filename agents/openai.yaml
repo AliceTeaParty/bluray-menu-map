@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blu-ray Menu Map"
+  short_description: "Map Blu-ray menus and chapters to local M2TS files"
+  default_prompt: "Use $bluray-menu-map to match each menu item on this local Blu-ray to its M2TS filenames, including chapters and extras."
